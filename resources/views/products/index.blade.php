@@ -22,17 +22,17 @@
                     <div class="row g-3">
                         <div class="col-md-5">
                             <label for="product_name" class="form-label">Product name</label>
-                            <input type="text" class="form-control" id="product_name" name="product_name" required>
+                            <input type="text" class="form-control" id="product_name" name="product_name" placeholder="Enter product name" required>
                             <div class="invalid-feedback" id="error-product_name"></div>
                         </div>
                         <div class="col-md-3">
                             <label for="quantity_in_stock" class="form-label">Quantity in stock</label>
-                            <input type="text" class="form-control" id="quantity_in_stock" name="quantity_in_stock" inputmode="numeric" required>
+                            <input type="text" class="form-control" id="quantity_in_stock" name="quantity_in_stock" inputmode="numeric" placeholder="e.g. 10" required>
                             <div class="invalid-feedback" id="error-quantity_in_stock"></div>
                         </div>
                         <div class="col-md-4">
                             <label for="price_per_item" class="form-label">Price per item</label>
-                            <input type="text" class="form-control" id="price_per_item" name="price_per_item" inputmode="decimal" required>
+                            <input type="text" class="form-control" id="price_per_item" name="price_per_item" inputmode="decimal" placeholder="e.g. 25.00" required>
                             <div class="invalid-feedback" id="error-price_per_item"></div>
                         </div>
                     </div>
@@ -112,17 +112,17 @@
                         <input type="hidden" id="edit_id">
                         <div class="mb-3">
                             <label for="edit_product_name" class="form-label">Product name</label>
-                            <input type="text" class="form-control" id="edit_product_name" required>
+                            <input type="text" class="form-control" id="edit_product_name" placeholder="Enter product name" required>
                             <div class="invalid-feedback" id="error-edit-product_name"></div>
                         </div>
                         <div class="mb-3">
                             <label for="edit_quantity_in_stock" class="form-label">Quantity in stock</label>
-                            <input type="text" class="form-control" id="edit_quantity_in_stock" inputmode="numeric" required>
+                            <input type="text" class="form-control" id="edit_quantity_in_stock" inputmode="numeric" placeholder="e.g. 10" required>
                             <div class="invalid-feedback" id="error-edit-quantity_in_stock"></div>
                         </div>
                         <div class="mb-3">
                             <label for="edit_price_per_item" class="form-label">Price per item</label>
-                            <input type="text" class="form-control" id="edit_price_per_item" inputmode="decimal" required>
+                            <input type="text" class="form-control" id="edit_price_per_item" inputmode="decimal" placeholder="e.g. 25.00" required>
                             <div class="invalid-feedback" id="error-edit-price_per_item"></div>
                         </div>
                     </div>
